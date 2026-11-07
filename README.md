@@ -1,33 +1,58 @@
-# Ysflamine
-
-Desarrollador de software enfocado en la construcción de aplicaciones útiles, eficientes y respaldadas por arquitecturas de código limpio.
-
-## Stack Técnico
-
-### Backend & Bases de Datos
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-
-### Frontend
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-
-### Infraestructura & Herramientas
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D22128.svg?style=flat-square&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-
-## Métricas
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ysflamine&show_icons=true&hide_border=true&theme=transparent&bg_color=00000000" alt="Estadísticas de GitHub" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysflamine&layout=compact&hide_border=true&theme=transparent&bg_color=00000000" alt="Lenguajes Top" height="150">
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Youssef%20Lamine&fontSize=60&fontColor=ffffff&animation=fadeIn" />
 </div>
 
-## Contacto
+## 👨‍💻 About Me
 
-✉️ [Email](mailto:ysflaminek@gmail.com)
+I am a **Full-Stack Developer and Systems Technician** focused on building efficient, scalable applications and the infrastructure that runs them. I don't just write code; I deploy it, secure it, and monitor it in real-world environments.
+
+With hands-on experience in **Linux server administration** and **modern web stacks**, I bridge the gap between development and operations. I am currently seeking **international opportunities (Erasmus+)** to bring my autonomous, problem-solving mindset to a professional engineering team.
+
+> 💡 **My philosophy:** Clean architecture, automated workflows, and production-ready deployments are not optional—they are the standard.
+
+---
+
+## 🛠️ Technical Arsenal
+
+| Domain | Technologies & Tools |
+|--------|----------------------|
+| **Backend** | PHP 8+, Laravel (Eloquent, Middleware, API), Java |
+| **Frontend** | React (Hooks), JavaScript (ES6+), Bootstrap, HTML5/CSS3 |
+| **Databases** | PostgreSQL, MariaDB, MySQL, Complex SQL Optimization |
+| **Infrastructure** | Linux (Debian/Ubuntu), Proxmox VE, Apache2/Nginx, systemd |
+| **Networking** | VLANs, DHCP/DNS, Firewalls (UFW/iptables), SSH, Reverse Proxies |
+| **DevOps & QA** | Git, GitHub, RESTful APIs, Bash Scripting, PHPUnit |
+
+---
+
+## 🖥️ Production Environment (Homelab)
+
+I maintain a **bare-metal Debian server** to test, deploy, and self-host applications in an environment that mirrors production:
+
+- 🐧 **Virtualization:** Proxmox VE for isolated testing environments.
+- 🌐 **Web Stack:** Nginx/Apache2 reverse proxies, SSL termination, and custom VirtualHosts.
+- 🔐 **Security:** SSH key-only authentication, fail2ban, and strict UFW rules.
+- 🔄 **Automation:** Custom Bash scripts for database backups, service monitoring, and cron job orchestration.
+
+*If it runs reliably on my infrastructure, it's ready for the world.*
+
+---
+
+## 📊 GitHub Metrics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=ysflamine&theme=dark&hide_border=false&show_icons=true" width="300" alt="GitHub Stats" />
+  <br/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ysflamine&theme=dark&layout=compact&hide_border=false" width="300" alt="Top Languages" />
+</p>   
+
+
+
+## 📫 Let's Connect
+
+- 📧 **Email:** [ysflaminek@gmail.com](mailto:ysflaminek@gmail.com)
+- 🌍 **Open to:** Erasmus+ internships and Junior Full-Stack / SysAdmin roles in Europe.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=120&section=footer"/>
+</div>
