@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Youssef%20Lamine&fontSize=60&fontColor=ffffff&animation=fadeIn" />
-</div>
-
 ## 👨‍💻 About Me
 
 I am a **Full-Stack Developer and Systems Technician** focused on building efficient, scalable applications and the infrastructure that runs them. I don't just write code; I deploy it, secure it, and monitor it in real-world environments.
